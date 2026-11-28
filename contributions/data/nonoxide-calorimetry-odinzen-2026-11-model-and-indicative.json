@@ -1,0 +1,1466 @@
+{
+ "records": [
+  {
+   "contribution_type": "B",
+   "system": "AG-SM",
+   "property": "HM_MIX",
+   "value": -21.2,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-21.2",
+   "unit_printed": "kJ/mol",
+   "state": {
+    "phases": [
+     {
+      "label": "liquid"
+     }
+    ],
+    "temperature_K": 1506.0,
+    "overall_composition": {
+     "SM": 0.38,
+     "AG": 0.62
+    },
+    "reference_state": {
+     "AG": {
+      "phase": "printed:not stated"
+     },
+     "SM": {
+      "phase": "printed:not stated"
+     }
+    }
+   },
+   "evidence_class": "model",
+   "method": {
+    "kind": "isoperibol calorimetry; minimum of the authors' combined data (this work and Ivanov 1992) treated with their ideal associated solution model"
+   },
+   "provenance": {
+    "doi": "10.1134/s0036024414020265",
+    "page": "201",
+    "quote": "ΔHmin = -21.2 kJ/mol at xSm = 0.38"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); model value: the integral over the whole range is 'determined by extrapolating over the uninvestigated region using the IAS model' (p. 201); the paper gives 1450-1506 K, recorded at 1506 K, the temperature of the model curves (Fig. 1) and of the Ag-rich data where the minimum lies; it replaces Ivanov 1992 Table 6 -22.0, which the 1992 equation does not reproduce (Michael E. Bustamante, 2026-11-26)"
+  },
+  {
+   "contribution_type": "B",
+   "system": "CE-IN",
+   "property": "PARTIAL_ENTHALPY",
+   "value": -120.1,
+   "unit": "kJ/mol",
+   "value_printed": "-120.1 ± 3.2",
+   "unit_printed": "kJ/mol",
+   "state": {
+    "phases": [
+     {
+      "label": "liquid"
+     }
+    ],
+    "temperature_K": 1500.0,
+    "overall_composition": {
+     "IN": 0.0,
+     "CE": 1.0
+    },
+    "reference_state": {
+     "CE": {
+      "phase": "printed:partial of In; liquid In"
+     },
+     "IN": {
+      "phase": "printed:partial of In; liquid In"
+     }
+    }
+   },
+   "evidence_class": "model",
+   "method": {
+    "kind": "isoperibol calorimetry; value from the authors' ideal associated solution (IAS) model fitted to their calorimetric data and literature data"
+   },
+   "provenance": {
+    "doi": "10.1007/s11106-015-9698-3",
+    "page": "196",
+    "quote": "ΔH(In), xIn=0 | -120.1 | 3.2",
+    "table": "1"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); model value: the authors' ideal associated solution model fitted to their calorimetry at 1500 K and literature data",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 3.2,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "CE-IN",
+   "property": "PARTIAL_ENTHALPY",
+   "value": -153.5,
+   "unit": "kJ/mol",
+   "value_printed": "-153.5 ± 4.5",
+   "unit_printed": "kJ/mol",
+   "state": {
+    "phases": [
+     {
+      "label": "liquid"
+     }
+    ],
+    "temperature_K": 1500.0,
+    "overall_composition": {
+     "CE": 0.0,
+     "IN": 1.0
+    },
+    "reference_state": {
+     "CE": {
+      "phase": "printed:partial of Ce; liquid Ce"
+     },
+     "IN": {
+      "phase": "printed:partial of Ce; liquid Ce"
+     }
+    }
+   },
+   "evidence_class": "model",
+   "method": {
+    "kind": "isoperibol calorimetry; value from the authors' ideal associated solution (IAS) model fitted to their calorimetric data and literature data"
+   },
+   "provenance": {
+    "doi": "10.1007/s11106-015-9698-3",
+    "page": "196",
+    "quote": "ΔH(Ce), xIn=1.0 | -153.5 | 4.5",
+    "table": "1"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); model value: the authors' ideal associated solution model fitted to their calorimetry at 1500 K and literature data",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 4.5,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "CE-IN",
+   "property": "HM_MIX",
+   "value": -43.8,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-43.8 ± 0.2",
+   "unit_printed": "kJ/mol",
+   "state": {
+    "phases": [
+     {
+      "label": "liquid"
+     }
+    ],
+    "temperature_K": 1500.0,
+    "overall_composition": {
+     "IN": 0.57,
+     "CE": 0.43
+    },
+    "reference_state": {
+     "CE": {
+      "phase": "printed:liquid Ce and liquid In; per mole of atoms"
+     },
+     "IN": {
+      "phase": "printed:liquid Ce and liquid In; per mole of atoms"
+     }
+    }
+   },
+   "evidence_class": "model",
+   "method": {
+    "kind": "isoperibol calorimetry; value from the authors' ideal associated solution (IAS) model fitted to their calorimetric data and literature data"
+   },
+   "provenance": {
+    "doi": "10.1007/s11106-015-9698-3",
+    "page": "197",
+    "quote": "ΔHmin = -43.8 ± 0.2 kJ/mol at xIn = 0.57"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); model value: the authors' ideal associated solution model fitted to their calorimetry at 1500 K and literature data",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 0.2,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "IN-NI",
+   "property": "PARTIAL_ENTHALPY",
+   "value": -48.5,
+   "unit": "kJ/mol",
+   "value_printed": "-48.5 ± 1.0",
+   "unit_printed": "kJ/mol",
+   "state": {
+    "phases": [
+     {
+      "label": "liquid"
+     }
+    ],
+    "temperature_K": 1800.0,
+    "overall_composition": {
+     "IN": 0.0,
+     "NI": 1.0
+    },
+    "reference_state": {
+     "IN": {
+      "phase": "printed:partial of In; infinite dilution in Ni; not stated"
+     },
+     "NI": {
+      "phase": "printed:partial of In; infinite dilution in Ni; not stated"
+     }
+    }
+   },
+   "evidence_class": "model",
+   "method": {
+    "kind": "isoperibol calorimetry; value from the authors' ideal associated solution (IAS) model fitted to their calorimetric data and literature data"
+   },
+   "provenance": {
+    "doi": "10.1007/s11106-015-9737-0",
+    "page": "467",
+    "quote": "ΔH∞_In = -48.5 ± 1.0"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); model value: the authors' ideal associated solution model fitted to their calorimetry (measured 0.85 < x(Ni) < 1) and literature data",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 1.0,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "IN-NI",
+   "property": "HM_MIX",
+   "value": -12.0,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-12.0 ± 0.1",
+   "unit_printed": "kJ/mol",
+   "state": {
+    "phases": [
+     {
+      "label": "liquid"
+     }
+    ],
+    "temperature_K": 1800.0,
+    "overall_composition": {
+     "NI": 0.59,
+     "IN": 0.41
+    },
+    "reference_state": {
+     "IN": {
+      "phase": "printed:not stated"
+     },
+     "NI": {
+      "phase": "printed:not stated"
+     }
+    }
+   },
+   "evidence_class": "model",
+   "method": {
+    "kind": "isoperibol calorimetry; value from the authors' ideal associated solution (IAS) model fitted to their calorimetric data and literature data"
+   },
+   "provenance": {
+    "doi": "10.1007/s11106-015-9737-0",
+    "page": "465",
+    "quote": "-12.0 ± 0.1 kJ/mol at xNi = 0.59"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); model value: the authors' ideal associated solution model fitted to their calorimetry (measured 0.85 < x(Ni) < 1) and literature data",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 0.1,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "B-MN",
+   "property": "HM_FORM",
+   "value": -21.1,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-21.1 ± 3.4",
+   "unit_printed": "kJ mol-1",
+   "state": {
+    "phases": [
+     {
+      "label": "MnB2"
+     }
+    ],
+    "temperature_K": 298.15,
+    "overall_composition": {
+     "MN": 0.333333,
+     "B": 0.666667
+    },
+    "reference_state": {
+     "MN": {
+      "phase": "printed:not stated; per 1/3 MnB2 (mole of atoms)"
+     },
+     "B": {
+      "phase": "printed:not stated; per 1/3 MnB2 (mole of atoms)"
+     }
+    }
+   },
+   "evidence_class": "experimental",
+   "method": {
+    "kind": "solution calorimetry"
+   },
+   "provenance": {
+    "doi": "10.1016/0021-9614(82)90025-8",
+    "page": "140",
+    "quote": "⟨ΔHf(⅓MnB2)⟩: -21.1 ± 3.4",
+    "table": "4"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); MnB2 marked preliminary by the authors",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 3.4,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "AL-TA",
+   "property": "HM_FORM",
+   "value": -19.9,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-19.9 ± 1.6",
+   "unit_printed": "kJ/g atom",
+   "state": {
+    "phases": [
+     {
+      "label": "Ta2Al"
+     }
+    ],
+    "temperature_K": 298.15,
+    "overall_composition": {
+     "TA": 0.666667,
+     "AL": 0.333333
+    },
+    "reference_state": {
+     "AL": {
+      "phase": "printed:solid Al and solid Ta; per g atom"
+     },
+     "TA": {
+      "phase": "printed:solid Al and solid Ta; per g atom"
+     }
+    }
+   },
+   "evidence_class": "experimental",
+   "method": {
+    "kind": "calorimetry"
+   },
+   "provenance": {
+    "doi": "10.1016/0925-8388(93)90621-s",
+    "page": "78",
+    "quote": "Ta2Al | -19.9 ± 1.6",
+    "table": "2"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); marked indicative by the authors",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 1.6,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "C-LU",
+   "property": "HM_FORM",
+   "value": -26.7,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-26.7 ± 1.8",
+   "unit_printed": "kJ/g.atom",
+   "state": {
+    "phases": [
+     {
+      "label": "LuC2"
+     }
+    ],
+    "temperature_K": 298.15,
+    "overall_composition": {
+     "LU": 0.333333,
+     "C": 0.666667
+    },
+    "reference_state": {
+     "C": {
+      "phase": "printed:solid Lu and solid C; per g.atom"
+     },
+     "LU": {
+      "phase": "printed:solid Lu and solid C; per g.atom"
+     }
+    }
+   },
+   "evidence_class": "experimental",
+   "method": {
+    "kind": "calorimetry"
+   },
+   "provenance": {
+    "doi": "10.1016/0925-8388(95)01563-9",
+    "page": "347",
+    "quote": "LuC2 | -26.7 ± 1.8",
+    "table": "1"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); partly calculated: the heat content of C is taken by the Kopp-Neumann rule",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 1.8,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "B-TM",
+   "property": "HM_FORM",
+   "value": -30.6,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-30.6 ± 3.0",
+   "unit_printed": "kJ/mol of atoms",
+   "state": {
+    "phases": [
+     {
+      "label": "TmB2"
+     }
+    ],
+    "temperature_K": 298.15,
+    "overall_composition": {
+     "TM": 0.333333,
+     "B": 0.666667
+    },
+    "reference_state": {
+     "TM": {
+      "phase": "printed:not stated; per mole of atoms"
+     },
+     "B": {
+      "phase": "printed:not stated; per mole of atoms"
+     }
+    }
+   },
+   "evidence_class": "experimental",
+   "method": {
+    "kind": "drop calorimetry"
+   },
+   "provenance": {
+    "doi": "10.1016/s0925-8388(99)00017-1",
+    "page": "181",
+    "quote": "TmB2 | -30.6 ± 3.0",
+    "table": "2"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); marked indicative by the authors",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 3.0,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "AG-TM",
+   "property": "HM_FORM",
+   "value": -24.0,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-24 ± 3",
+   "unit_printed": "kJ/mol of atoms",
+   "state": {
+    "phases": [
+     {
+      "label": "Ag2Tm"
+     }
+    ],
+    "temperature_K": 298.15,
+    "overall_composition": {
+     "TM": 0.333,
+     "AG": 0.667
+    },
+    "reference_state": {
+     "AG": {
+      "phase": "printed:solid Ag and solid Tm; per mole of atoms"
+     },
+     "TM": {
+      "phase": "printed:solid Ag and solid Tm; per mole of atoms"
+     }
+    }
+   },
+   "evidence_class": "experimental",
+   "method": {
+    "kind": "calorimetry"
+   },
+   "provenance": {
+    "doi": "10.1016/j.jallcom.2003.11.160",
+    "page": "75",
+    "quote": "Ag2Tm | -24 ± 3 kJ/mol of atoms"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); Ag2Tm marked indicative by the authors",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 3.0,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "AL-PR",
+   "property": "PARTIAL_ENTHALPY",
+   "value": -190.7,
+   "unit": "kJ/mol",
+   "value_printed": "-190.7 ± 7.0",
+   "unit_printed": "kJ/mol",
+   "state": {
+    "phases": [
+     {
+      "label": "liquid"
+     }
+    ],
+    "temperature_K": 1500.0,
+    "overall_composition": {
+     "PR": 0.0,
+     "AL": 1.0
+    },
+    "reference_state": {
+     "AL": {
+      "phase": "printed:partial of Pr; infinite dilution in Al; not stated"
+     },
+     "PR": {
+      "phase": "printed:partial of Pr; infinite dilution in Al; not stated"
+     }
+    }
+   },
+   "evidence_class": "model",
+   "method": {
+    "kind": "isoperibol calorimetry; value from the authors' ideal associated solution (IAS) model fitted to their calorimetric data and literature data"
+   },
+   "provenance": {
+    "doi": "10.1007/s11106-016-9783-2",
+    "page": "81",
+    "quote": "ΔH∞_Pr = -190.7 ± 7.0"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); model value: Table 3 is 'fitted according to the IAS model'; the minimum is extrapolated into the supercooled melt range",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 7.0,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "AL-PR",
+   "property": "PARTIAL_ENTHALPY",
+   "value": -94.6,
+   "unit": "kJ/mol",
+   "value_printed": "-94.6 ± 4.8",
+   "unit_printed": "kJ/mol",
+   "state": {
+    "phases": [
+     {
+      "label": "liquid"
+     }
+    ],
+    "temperature_K": 1500.0,
+    "overall_composition": {
+     "AL": 0.0,
+     "PR": 1.0
+    },
+    "reference_state": {
+     "AL": {
+      "phase": "printed:partial of Al; infinite dilution in Pr; not stated"
+     },
+     "PR": {
+      "phase": "printed:partial of Al; infinite dilution in Pr; not stated"
+     }
+    }
+   },
+   "evidence_class": "model",
+   "method": {
+    "kind": "isoperibol calorimetry; value from the authors' ideal associated solution (IAS) model fitted to their calorimetric data and literature data"
+   },
+   "provenance": {
+    "doi": "10.1007/s11106-016-9783-2",
+    "page": "81",
+    "quote": "ΔH∞_Al = -94.6 ± 4.8"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); model value: Table 3 is 'fitted according to the IAS model'; the minimum is extrapolated into the supercooled melt range",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 4.8,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "AL-PR",
+   "property": "HM_MIX",
+   "value": -43.1,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-43.1 ± 0.4",
+   "unit_printed": "kJ/mol",
+   "state": {
+    "phases": [
+     {
+      "label": "liquid"
+     }
+    ],
+    "temperature_K": 1500.0,
+    "overall_composition": {
+     "PR": 0.33,
+     "AL": 0.67
+    },
+    "reference_state": {
+     "AL": {
+      "phase": "printed:not stated"
+     },
+     "PR": {
+      "phase": "printed:not stated"
+     }
+    }
+   },
+   "evidence_class": "model",
+   "method": {
+    "kind": "isoperibol calorimetry; value from the authors' ideal associated solution (IAS) model fitted to their calorimetric data and literature data"
+   },
+   "provenance": {
+    "doi": "10.1007/s11106-016-9783-2",
+    "page": "81",
+    "quote": "ΔHmin = -43.1 ± 0.4 kJ/mol at xPr = 0.33"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); model value: Table 3 is 'fitted according to the IAS model'; the minimum is extrapolated into the supercooled melt range",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 0.4,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "GE-LA",
+   "property": "PARTIAL_ENTHALPY",
+   "value": -245.0,
+   "unit": "kJ/mol",
+   "value_printed": "-245",
+   "unit_printed": "kJ/mol",
+   "state": {
+    "phases": [
+     {
+      "label": "liquid"
+     }
+    ],
+    "temperature_K": 1470.0,
+    "overall_composition": {
+     "LA": 0.0,
+     "GE": 1.0
+    },
+    "reference_state": {
+     "GE": {
+      "phase": "printed:partial of La; infinite dilution in Ge; not stated"
+     },
+     "LA": {
+      "phase": "printed:partial of La; infinite dilution in Ge; not stated"
+     }
+    }
+   },
+   "evidence_class": "model",
+   "method": {
+    "kind": "isoperibol calorimetry; value from the authors' ideal associated solution (IAS) model fitted to their calorimetric data and literature data"
+   },
+   "provenance": {
+    "doi": "10.1134/s0036024417080313",
+    "page": "1380",
+    "quote": "ΔH∞_La = ΔH∞_Ge = -245 kJ/mol at 1470 K"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); model value: Table 3 is 'according to the optimized IAS model' fitted to the authors' calorimetry"
+  },
+  {
+   "contribution_type": "B",
+   "system": "ND-NI",
+   "property": "HM_MIX",
+   "value": -33.9,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-33.9 ± 0.8",
+   "unit_printed": "kJ/mole",
+   "state": {
+    "phases": [
+     {
+      "label": "liquid"
+     }
+    ],
+    "temperature_K": 1750.0,
+    "overall_composition": {
+     "NI": 0.63,
+     "ND": 0.37
+    },
+    "reference_state": {
+     "ND": {
+      "phase": "printed:liquid Nd and liquid Ni; per mole of atoms"
+     },
+     "NI": {
+      "phase": "printed:liquid Nd and liquid Ni; per mole of atoms"
+     }
+    }
+   },
+   "evidence_class": "model",
+   "method": {
+    "kind": "isoperibol calorimetry; value from the authors' ideal associated solution (IAS) model fitted to their calorimetric data and literature data"
+   },
+   "provenance": {
+    "doi": "10.1007/s11106-020-00115-y",
+    "page": "584",
+    "quote": "ΔHmin = -33.9 ± 0.8 kJ/mole at xNi = 0.63"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); model value: Table 2 is 'determined in optimization of IAS model parameters' from the authors' calorimetry and literature data",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 0.8,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "ND-NI",
+   "property": "PARTIAL_ENTHALPY",
+   "value": -78.0,
+   "unit": "kJ/mol",
+   "value_printed": "-78.0 ± 3.2",
+   "unit_printed": "kJ/mole",
+   "state": {
+    "phases": [
+     {
+      "label": "liquid"
+     }
+    ],
+    "temperature_K": 1750.0,
+    "overall_composition": {
+     "NI": 0.0,
+     "ND": 1.0
+    },
+    "reference_state": {
+     "ND": {
+      "phase": "printed:partial of Ni; liquid Ni"
+     },
+     "NI": {
+      "phase": "printed:partial of Ni; liquid Ni"
+     }
+    }
+   },
+   "evidence_class": "model",
+   "method": {
+    "kind": "isoperibol calorimetry; value from the authors' ideal associated solution (IAS) model fitted to their calorimetric data and literature data"
+   },
+   "provenance": {
+    "doi": "10.1007/s11106-020-00115-y",
+    "page": "584",
+    "quote": "-ΔH(Ni), xNi=0 | 78.0 ± 3.2",
+    "table": "2"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); model value: Table 2 is 'determined in optimization of IAS model parameters' from the authors' calorimetry and literature data",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 3.2,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "FE-NB",
+   "property": "HM_FORM",
+   "value": -5.3,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-5.3 ± 1.7",
+   "unit_printed": "kJ/mol of atoms",
+   "state": {
+    "phases": [
+     {
+      "label": "Fe2Nb"
+     }
+    ],
+    "temperature_K": 298.15,
+    "overall_composition": {
+     "FE": 0.666667,
+     "NB": 0.333333
+    },
+    "reference_state": {
+     "FE": {
+      "phase": "printed:not stated; per mole of atoms"
+     },
+     "NB": {
+      "phase": "printed:not stated; per mole of atoms"
+     }
+    }
+   },
+   "evidence_class": "experimental",
+   "method": {
+    "kind": "calorimetry"
+   },
+   "provenance": {
+    "doi": "10.1016/j.jallcom.2005.08.006",
+    "page": "145",
+    "quote": "Fe2Nb | −5.3 ± 1.7",
+    "table": "2"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); listed by the authors under 'Indicative values' in Table 2 (samples with a significant second phase)",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 1.7,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "CO-NB",
+   "property": "HM_FORM",
+   "value": -6.6,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-6.6 ± 1.7",
+   "unit_printed": "kJ/mol of atoms",
+   "state": {
+    "phases": [
+     {
+      "label": "Co2Nb"
+     }
+    ],
+    "temperature_K": 298.15,
+    "overall_composition": {
+     "CO": 0.666667,
+     "NB": 0.333333
+    },
+    "reference_state": {
+     "CO": {
+      "phase": "printed:not stated; per mole of atoms"
+     },
+     "NB": {
+      "phase": "printed:not stated; per mole of atoms"
+     }
+    }
+   },
+   "evidence_class": "experimental",
+   "method": {
+    "kind": "calorimetry"
+   },
+   "provenance": {
+    "doi": "10.1016/j.jallcom.2005.08.006",
+    "page": "145",
+    "quote": "Co2Nb | −6.6 ± 1.7",
+    "table": "2"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); listed by the authors under 'Indicative values' in Table 2 (samples with a significant second phase)",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 1.7,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "NB-NI",
+   "property": "HM_FORM",
+   "value": -16.8,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-16.8 ± 1.5",
+   "unit_printed": "kJ/mol of atoms",
+   "state": {
+    "phases": [
+     {
+      "label": "Ni3Nb"
+     }
+    ],
+    "temperature_K": 298.15,
+    "overall_composition": {
+     "NI": 0.75,
+     "NB": 0.25
+    },
+    "reference_state": {
+     "NB": {
+      "phase": "printed:not stated; per mole of atoms"
+     },
+     "NI": {
+      "phase": "printed:not stated; per mole of atoms"
+     }
+    }
+   },
+   "evidence_class": "experimental",
+   "method": {
+    "kind": "calorimetry"
+   },
+   "provenance": {
+    "doi": "10.1016/j.jallcom.2005.08.006",
+    "page": "145",
+    "quote": "Ni3Nb | −16.8 ± 1.5",
+    "table": "2"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); listed by the authors under 'Indicative values' in Table 2 (samples with a significant second phase)",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 1.5,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "SI-ZR",
+   "property": "HM_FORM",
+   "value": -91.9,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-91.9 ± 1.9",
+   "unit_printed": "kJ/mol of atoms",
+   "state": {
+    "phases": [
+     {
+      "label": "Zr5Si4"
+     }
+    ],
+    "temperature_K": 298.15,
+    "overall_composition": {
+     "ZR": 0.555556,
+     "SI": 0.444444
+    },
+    "reference_state": {
+     "ZR": {
+      "phase": "printed:solid Zr and solid Si; per mole of atoms"
+     },
+     "SI": {
+      "phase": "printed:solid Zr and solid Si; per mole of atoms"
+     }
+    }
+   },
+   "evidence_class": "experimental",
+   "method": {
+    "kind": "calorimetry"
+   },
+   "provenance": {
+    "doi": "10.1016/s0925-8388(98)00504-0",
+    "page": "196",
+    "quote": "Zr5Si4 | -91.9 ± 1.9*",
+    "table": "2"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); Zr5Si4 marked 'Indicative value' by the authors (sample with about 10-15% ZrSi)",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 1.9,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "OS-SC",
+   "property": "HM_FORM",
+   "value": -19.7,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-19.7 ± 1.2",
+   "unit_printed": "kJ/mol of atoms",
+   "state": {
+    "phases": [
+     {
+      "label": "ScOs2"
+     }
+    ],
+    "temperature_K": 298.15,
+    "overall_composition": {
+     "SC": 0.333333,
+     "OS": 0.666667
+    },
+    "reference_state": {
+     "SC": {
+      "phase": "printed:not stated; per mole of atoms"
+     },
+     "OS": {
+      "phase": "printed:not stated; per mole of atoms"
+     }
+    }
+   },
+   "evidence_class": "experimental",
+   "method": {
+    "kind": "calorimetry"
+   },
+   "provenance": {
+    "doi": "10.1016/j.jallcom.2005.08.006",
+    "page": "145",
+    "quote": "ScOs2 | −19.7 ± 1.2",
+    "table": "2"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); listed by the authors under 'Indicative values' in Table 2 (samples with a significant second phase)",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 1.2,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "CO-V",
+   "property": "HM_FORM",
+   "value": -6.5,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-6.5 ± 1.4",
+   "unit_printed": "kJ/mol of atoms",
+   "state": {
+    "phases": [
+     {
+      "label": "VCo3"
+     }
+    ],
+    "temperature_K": 298.15,
+    "overall_composition": {
+     "V": 0.25,
+     "CO": 0.75
+    },
+    "reference_state": {
+     "V": {
+      "phase": "printed:not stated; per mole of atoms"
+     },
+     "CO": {
+      "phase": "printed:not stated; per mole of atoms"
+     }
+    }
+   },
+   "evidence_class": "experimental",
+   "method": {
+    "kind": "calorimetry"
+   },
+   "provenance": {
+    "doi": "10.1016/j.jallcom.2005.08.006",
+    "page": "145",
+    "quote": "VCo3 | −6.5 ± 1.4",
+    "table": "2"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); listed by the authors under 'Indicative values' in Table 2 (samples with a significant second phase)",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 1.4,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "IR-V",
+   "property": "HM_FORM",
+   "value": -29.4,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-29.4 ± 2.1",
+   "unit_printed": "kJ/mol of atoms",
+   "state": {
+    "phases": [
+     {
+      "label": "V3Ir"
+     }
+    ],
+    "temperature_K": 298.15,
+    "overall_composition": {
+     "V": 0.75,
+     "IR": 0.25
+    },
+    "reference_state": {
+     "V": {
+      "phase": "printed:not stated; per mole of atoms"
+     },
+     "IR": {
+      "phase": "printed:not stated; per mole of atoms"
+     }
+    }
+   },
+   "evidence_class": "experimental",
+   "method": {
+    "kind": "calorimetry"
+   },
+   "provenance": {
+    "doi": "10.1016/j.jallcom.2005.08.006",
+    "page": "145",
+    "quote": "V3Ir | −29.4 ± 2.1",
+    "table": "2"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); listed by the authors under 'Indicative values' in Table 2 (samples with a significant second phase)",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 2.1,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "FE-Y",
+   "property": "HM_FORM",
+   "value": -1.7,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-1.7 ± 1.1",
+   "unit_printed": "kJ/mol of atoms",
+   "state": {
+    "phases": [
+     {
+      "label": "Fe3Y"
+     }
+    ],
+    "temperature_K": 298.15,
+    "overall_composition": {
+     "FE": 0.75,
+     "Y": 0.25
+    },
+    "reference_state": {
+     "FE": {
+      "phase": "printed:not stated; per mole of atoms"
+     },
+     "Y": {
+      "phase": "printed:not stated; per mole of atoms"
+     }
+    }
+   },
+   "evidence_class": "experimental",
+   "method": {
+    "kind": "calorimetry"
+   },
+   "provenance": {
+    "doi": "10.1016/j.jallcom.2005.08.006",
+    "page": "145",
+    "quote": "Fe3Y | −1.7 ± 1.1",
+    "table": "2"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); listed by the authors under 'Indicative values' in Table 2 (samples with a significant second phase)",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 1.1,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "FE-Y",
+   "property": "HM_FORM",
+   "value": -0.2,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-0.2 ± 1.0",
+   "unit_printed": "kJ/mol of atoms",
+   "state": {
+    "phases": [
+     {
+      "label": "Fe2Y"
+     }
+    ],
+    "temperature_K": 298.15,
+    "overall_composition": {
+     "FE": 0.666667,
+     "Y": 0.333333
+    },
+    "reference_state": {
+     "FE": {
+      "phase": "printed:not stated; per mole of atoms"
+     },
+     "Y": {
+      "phase": "printed:not stated; per mole of atoms"
+     }
+    }
+   },
+   "evidence_class": "experimental",
+   "method": {
+    "kind": "calorimetry"
+   },
+   "provenance": {
+    "doi": "10.1016/j.jallcom.2005.08.006",
+    "page": "145",
+    "quote": "Fe2Y | −0.2 ± 1.0",
+    "table": "2"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); listed by the authors under 'Indicative values' in Table 2 (samples with a significant second phase)",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 1.0,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "CO-TA",
+   "property": "HM_FORM",
+   "value": -6.3,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-6.3 ± 2.1",
+   "unit_printed": "kJ/mol of atoms",
+   "state": {
+    "phases": [
+     {
+      "label": "Co2Ta"
+     }
+    ],
+    "temperature_K": 298.15,
+    "overall_composition": {
+     "CO": 0.666667,
+     "TA": 0.333333
+    },
+    "reference_state": {
+     "CO": {
+      "phase": "printed:not stated; per mole of atoms"
+     },
+     "TA": {
+      "phase": "printed:not stated; per mole of atoms"
+     }
+    }
+   },
+   "evidence_class": "experimental",
+   "method": {
+    "kind": "calorimetry"
+   },
+   "provenance": {
+    "doi": "10.1016/j.jallcom.2005.08.006",
+    "page": "145",
+    "quote": "Co2Ta | −6.3 ± 2.1",
+    "table": "2"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); listed by the authors under 'Indicative values' in Table 2 (samples with a significant second phase)",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 2.1,
+     "kind": "as printed (±)"
+    }
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "FE-TA",
+   "property": "HM_FORM",
+   "value": -6.3,
+   "unit": "kJ/mol-atom",
+   "value_printed": "-6.3 ± 1.9",
+   "unit_printed": "kJ/mol of atoms",
+   "state": {
+    "phases": [
+     {
+      "label": "Fe2Ta"
+     }
+    ],
+    "temperature_K": 298.15,
+    "overall_composition": {
+     "FE": 0.666667,
+     "TA": 0.333333
+    },
+    "reference_state": {
+     "FE": {
+      "phase": "printed:not stated; per mole of atoms"
+     },
+     "TA": {
+      "phase": "printed:not stated; per mole of atoms"
+     }
+    }
+   },
+   "evidence_class": "experimental",
+   "method": {
+    "kind": "calorimetry"
+   },
+   "provenance": {
+    "doi": "10.1016/j.jallcom.2005.08.006",
+    "page": "145",
+    "quote": "Fe2Ta | −6.3 ± 1.9",
+    "table": "2"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "affiliation": "Odinzen LLC",
+    "credit_opt_in": true
+   },
+   "licence_consent": "CC-BY-4.0",
+   "note": "Michael E. Bustamante (Odinzen LLC) in collaboration with Kristina Lilova and Alexandra Navrotsky (School of Molecular Sciences, Arizona State University); listed by the authors under 'Indicative values' in Table 2 (samples with a significant second phase)",
+   "uncertainty": {
+    "sigma_printed": {
+     "value": 1.9,
+     "kind": "as printed (±)"
+    }
+   }
+  }
+ ]
+}
