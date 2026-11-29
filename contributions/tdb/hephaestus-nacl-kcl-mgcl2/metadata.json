@@ -1,0 +1,68 @@
+{
+  "contribution_type": "E",
+  "system": "CL-K-MG-NA",
+  "tdb_file": "NaCl-KCl-MgCl2.dat",
+  "format": "ChemSage .dat (MQMQA liquid as SUBQ)",
+  "sha256": "498f8ba2cb15927b29f3b75d7b61df30fbeeaec78dd5957572b7e3e3f133bc5a",
+  "companion_files": [
+    {
+      "file": "NaCl-KCl-MgCl2.utdb",
+      "format": "uTDB (TDB grammar with MQ* parameters)",
+      "sha256": "053fb161463a5838819eaa5998c3926c13501a2c9d1861227d8a38d95a0b26f9",
+      "note": "written by Hephaestus from the .dat; same model, energies identical"
+    }
+  ],
+  "assessment_doi": "10.5281/zenodo.24353451",
+  "release": {
+    "software": "Hephaestus",
+    "version": "0.8.1",
+    "doi": "10.5281/zenodo.24353451",
+    "note": "The .dat files are byte-identical in Hephaestus v0.7.0 (10.5281/zenodo.24210541) and v0.8.1."
+  },
+  "assessed_by": "Odinzen LLC",
+  "licence": "CC-BY-SA-4.0",
+  "licence_holder": "Odinzen LLC",
+  "rights_confirmed": true,
+  "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151"
+  },
+  "model_references": [
+    "10.1007/s11663-000-0103-2",
+    "10.1007/s11661-001-0226-3"
+  ],
+  "phases": [
+    {
+      "phase": "NACL-KCL-MGCL2-LIQUID",
+      "model": "MQMQA (SUBQ), one anion",
+      "end_member_gibbs_energies": "as in the three binaries",
+      "parameters": "the three binaries combined (Muggianu), plus one ternary term fitted here",
+      "data": [
+        "Mohan et al. 2018 DSC melting point, 387 degC, doi:10.1016/j.enconman.2018.04.100"
+      ]
+    },
+    {
+      "phase": "HALITE",
+      "model": "CEF",
+      "end_member_gibbs_energies": "as in NaCl-KCl",
+      "parameters": "as in NaCl-KCl"
+    },
+    {
+      "phase": "MGCL2_SOLID",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "as in NaCl-MgCl2",
+      "parameters": "none"
+    },
+    {
+      "phase": "KMGCL3",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "as in KCl-MgCl2",
+      "parameters": "as in KCl-MgCl2"
+    }
+  ],
+  "caveats": [
+    "one ternary datum",
+    "liquid Cp about 20% low"
+  ],
+  "provenance_in_release": "data/nacl-kcl-mgcl2/PROVENANCE.md of Hephaestus v0.8.1; where it differs, this file was checked against the .dat"
+}

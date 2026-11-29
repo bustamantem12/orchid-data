@@ -1,0 +1,62 @@
+{
+  "contribution_type": "E",
+  "system": "CL-K-LI",
+  "tdb_file": "LiCl-KCl.dat",
+  "format": "ChemSage .dat (MQMQA liquid as SUBQ)",
+  "sha256": "f6456baa617c267d2e196932fc3583436940f874cbc7671ac80fca626501fae8",
+  "companion_files": [
+    {
+      "file": "LiCl-KCl.utdb",
+      "format": "uTDB (TDB grammar with MQ* parameters)",
+      "sha256": "592808504683acdca2beefd34adf2a722c92a61394b02579fd144e53f4ee6223",
+      "note": "written by Hephaestus from the .dat; same model, energies identical"
+    }
+  ],
+  "assessment_doi": "10.5281/zenodo.24353451",
+  "release": {
+    "software": "Hephaestus",
+    "version": "0.8.1",
+    "doi": "10.5281/zenodo.24353451",
+    "note": "The .dat files are byte-identical in Hephaestus v0.7.0 (10.5281/zenodo.24210541) and v0.8.1."
+  },
+  "assessed_by": "Odinzen LLC",
+  "licence": "CC-BY-SA-4.0",
+  "licence_holder": "Odinzen LLC",
+  "rights_confirmed": true,
+  "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151"
+  },
+  "model_references": [
+    "10.1007/s11663-000-0103-2",
+    "10.1007/s11661-001-0226-3"
+  ],
+  "phases": [
+    {
+      "phase": "LICL-KCL-LIQUID",
+      "model": "MQMQA (SUBQ), one anion",
+      "end_member_gibbs_energies": "TKV evaluation via the Chlorides reference; Cp from Maier-Kelley fits to Barin points",
+      "parameters": "fitted here: one a + bT term and one chi term",
+      "data": [
+        "eutectic as given by Janz 1992 and Solomons 1958",
+        "fusion enthalpy Solomons 1958"
+      ]
+    },
+    {
+      "phase": "LICL_SOLID",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "TKV evaluation via the Chlorides reference; Cp from Maier-Kelley fits to Barin points",
+      "parameters": "none"
+    },
+    {
+      "phase": "KCL_SOLID",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "TKV evaluation via the Chlorides reference; Cp from Maier-Kelley fits to Barin points",
+      "parameters": "none"
+    }
+  ],
+  "caveats": [
+    "the liquidus shape is not fitted"
+  ],
+  "provenance_in_release": "data/licl-kcl/PROVENANCE.md of Hephaestus v0.8.1; where it differs, this file was checked against the .dat"
+}

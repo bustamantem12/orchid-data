@@ -1,0 +1,55 @@
+{
+  "contribution_type": "E",
+  "system": "CL-K-NA",
+  "tdb_file": "NaCl-KCl.dat",
+  "format": "ChemSage .dat (MQMQA liquid as SUBQ)",
+  "sha256": "cb78e607c76c3ca2a45c58232d9afc3bfa86a99ab94488e746de4aaf2eeb2a21",
+  "companion_files": [
+    {
+      "file": "NaCl-KCl.utdb",
+      "format": "uTDB (TDB grammar with MQ* parameters)",
+      "sha256": "5749f0611659d2fdeff28852222a177b6ddd55840a03353720aa1349654a400e",
+      "note": "written by Hephaestus from the .dat; same model, energies identical"
+    }
+  ],
+  "assessment_doi": "10.5281/zenodo.24353451",
+  "release": {
+    "software": "Hephaestus",
+    "version": "0.8.1",
+    "doi": "10.5281/zenodo.24353451",
+    "note": "The .dat files are byte-identical in Hephaestus v0.7.0 (10.5281/zenodo.24210541) and v0.8.1."
+  },
+  "assessed_by": "Odinzen LLC",
+  "licence": "CC-BY-SA-4.0",
+  "licence_holder": "Odinzen LLC",
+  "rights_confirmed": true,
+  "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151"
+  },
+  "model_references": [
+    "10.1007/s11663-000-0103-2",
+    "10.1007/s11661-001-0226-3"
+  ],
+  "phases": [
+    {
+      "phase": "NACL-KCL-LIQUID",
+      "model": "MQMQA (SUBQ), one anion",
+      "end_member_gibbs_energies": "TKV evaluation via the Chlorides reference; Cp from Maier-Kelley fits to Barin points",
+      "parameters": "fitted here: one term",
+      "data": [
+        "Hersh and Kleppa 1965 mixing enthalpy"
+      ]
+    },
+    {
+      "phase": "HALITE",
+      "model": "CEF",
+      "end_member_gibbs_energies": "TKV evaluation via the Chlorides reference; Cp from Maier-Kelley fits to Barin points",
+      "parameters": "W set from the evaluated 768.15 K consolute point (Sangster and Pelton 1987)"
+    }
+  ],
+  "caveats": [
+    "the liquidus shape is not fitted; the minimum comes out 17.6 K low (Sangster and Pelton 1987, validation only)"
+  ],
+  "provenance_in_release": "data/nacl-kcl/PROVENANCE.md of Hephaestus v0.8.1; where it differs, this file was checked against the .dat"
+}

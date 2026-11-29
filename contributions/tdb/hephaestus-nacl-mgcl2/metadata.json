@@ -1,0 +1,63 @@
+{
+  "contribution_type": "E",
+  "system": "CL-MG-NA",
+  "tdb_file": "NaCl-MgCl2.dat",
+  "format": "ChemSage .dat (MQMQA liquid as SUBQ)",
+  "sha256": "c3ad0010184852974d5c3a6d9cf981b44ea6833f84e78b348c141b9ccc464495",
+  "companion_files": [
+    {
+      "file": "NaCl-MgCl2.utdb",
+      "format": "uTDB (TDB grammar with MQ* parameters)",
+      "sha256": "a83a4aba291a61207b0e6cd021c1115c053d0aec320c5631502a51465827426f",
+      "note": "written by Hephaestus from the .dat; same model, energies identical"
+    }
+  ],
+  "assessment_doi": "10.5281/zenodo.24353451",
+  "release": {
+    "software": "Hephaestus",
+    "version": "0.8.1",
+    "doi": "10.5281/zenodo.24353451",
+    "note": "The .dat files are byte-identical in Hephaestus v0.7.0 (10.5281/zenodo.24210541) and v0.8.1."
+  },
+  "assessed_by": "Odinzen LLC",
+  "licence": "CC-BY-SA-4.0",
+  "licence_holder": "Odinzen LLC",
+  "rights_confirmed": true,
+  "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151"
+  },
+  "model_references": [
+    "10.1007/s11663-000-0103-2",
+    "10.1007/s11661-001-0226-3"
+  ],
+  "phases": [
+    {
+      "phase": "NACL-MGCL2-LIQUID",
+      "model": "MQMQA (SUBQ), one anion",
+      "end_member_gibbs_energies": "TKV evaluation via the Chlorides reference; Cp from Maier-Kelley fits to Barin points; MgCl2 Cp Robie and Hemingway",
+      "parameters": "fitted here: one constant and one chi term",
+      "data": [
+        "eutectic from Villada et al. 2021 review, Table 1, doi:10.1016/j.solmat.2021.111344",
+        "cross-check: Duemmler et al. 2022, doi:10.1016/j.jnucmat.2022.153916",
+        "topology only: Villada et al. 2022, doi:10.3389/fenrg.2022.809663"
+      ]
+    },
+    {
+      "phase": "NACL_SOLID",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "TKV evaluation via the Chlorides reference; Cp from Maier-Kelley fits to Barin points",
+      "parameters": "none"
+    },
+    {
+      "phase": "MGCL2_SOLID",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "TKV evaluation; Cp the Robie and Hemingway Maier-Kelley model",
+      "parameters": "none"
+    }
+  ],
+  "caveats": [
+    "whether double salts exist is unsettled; none are included"
+  ],
+  "provenance_in_release": "data/nacl-mgcl2/PROVENANCE.md of Hephaestus v0.8.1; where it differs, this file was checked against the .dat"
+}

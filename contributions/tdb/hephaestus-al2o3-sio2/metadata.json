@@ -1,0 +1,69 @@
+{
+  "contribution_type": "E",
+  "system": "AL-O-SI",
+  "tdb_file": "Al2O3-SiO2.dat",
+  "format": "ChemSage .dat (MQMQA liquid as SUBQ)",
+  "sha256": "e79e0b71e52ed03284c451a60eebbb2023f8cb47766ffae7846cc7a4f160dc22",
+  "companion_files": [
+    {
+      "file": "Al2O3-SiO2.utdb",
+      "format": "uTDB (TDB grammar with MQ* parameters)",
+      "sha256": "5d10271995f2826ce3006780fa9dda0a3d6866d2beb7646d41f570eb17725749",
+      "note": "written by Hephaestus from the .dat; same model, energies identical"
+    }
+  ],
+  "assessment_doi": "10.5281/zenodo.24353451",
+  "release": {
+    "software": "Hephaestus",
+    "version": "0.8.1",
+    "doi": "10.5281/zenodo.24353451",
+    "note": "The .dat files are byte-identical in Hephaestus v0.7.0 (10.5281/zenodo.24210541) and v0.8.1."
+  },
+  "assessed_by": "Odinzen LLC",
+  "licence": "CC-BY-SA-4.0",
+  "licence_holder": "Odinzen LLC",
+  "rights_confirmed": true,
+  "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151"
+  },
+  "model_references": [
+    "10.1007/s11663-000-0103-2",
+    "10.1007/s11661-001-0226-3"
+  ],
+  "phases": [
+    {
+      "phase": "SIO2-ALO1.5-LIQUID",
+      "model": "MQMQA (SUBQ), one anion",
+      "end_member_gibbs_energies": "SiO2 and AlO1.5 as in the CaO-SiO2 and CaO-Al2O3 assessments",
+      "parameters": "fitted here: three excess terms",
+      "data": [
+        "Bowen and Greig 1924 quench brackets, Tables Ia and Ib"
+      ]
+    },
+    {
+      "phase": "SIO2_CRISTOBALITE",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "as for the liquid end-member",
+      "parameters": "none"
+    },
+    {
+      "phase": "AL2O3_CORUNDUM",
+      "model": "stoichiometric",
+      "end_member_gibbs_energies": "as for the liquid end-member",
+      "parameters": "none"
+    },
+    {
+      "phase": "AL6SI2O13",
+      "model": "stoichiometric (mullite)",
+      "end_member_gibbs_energies": "Robie and Hemingway 1995, USGS Bulletin 2131, Haas-Fisher Cp with the T^-0.5 term",
+      "parameters": "none"
+    }
+  ],
+  "caveats": [
+    "model eutectic 1846 K against 1818 K measured",
+    "mullite melts congruently at 2140 K in the model; the literature is split (peritectic or congruent)",
+    "Al2SiO5 polymorphs not included"
+  ],
+  "provenance_in_release": "data/al2o3-sio2/PROVENANCE.md of Hephaestus v0.8.1; where it differs, this file was checked against the .dat"
+}
