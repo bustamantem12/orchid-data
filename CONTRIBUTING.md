@@ -3,7 +3,28 @@
 ORCHID gets better when the people who use it tell us where it is wrong and what it is missing. Every contribution
 is checked against its source before it reaches a release, and every accepted contribution is credited.
 
-## Ways to help
+## Send us your data by e-mail
+
+We welcome TDB files and thermodynamic data of every kind: phase equilibria (phase boundaries, invariant reactions,
+phase compositions) and thermodynamic measurements (enthalpies, heat capacities, chemical potentials, activities, partial and vapour pressures).
+E-mail [contribute@orchid-project.org](mailto:contribute@orchid-project.org) with your files attached, in whatever
+form you have them: a spreadsheet, a table, a TDB file, a list of corrections. No GitHub and no templates.
+
+ORCHID does not record bare numbers: it records the thermodynamic state each value belongs to. We will therefore
+appreciate whatever you can tell us about the state behind your data. Please tell us:
+
+- your name for the credit, and your ORCID iD if you have one;
+- the DOI of the source, or that the data are unpublished;
+- that we may release the data under CC BY 4.0 (a TDB file under its own open licence);
+- what you know of the state behind each value: the phases present, temperature, pressure, overall and phase
+  compositions, reference states, method and uncertainty. Leave out what you do not know; we will ask.
+
+We do the rest. You get back a short list of your values, one per line, to confirm, and for a TDB file a check report
+with its calculated phase diagram drawn against the measurements ORCHID holds. Nothing is released before you reply,
+and you are credited by name. Unpublished data are welcome; we help you give them a DOI on Zenodo. Please send DOIs
+rather than PDFs of papers. The routes below are for those who prefer to work in GitHub.
+
+## Ways to help through GitHub
 
 **Report a wrong value.** Every value on [data.orchid-project.org](https://data.orchid-project.org) has a
 **report** link that opens a pre-filled issue ([Report an error in a value](https://github.com/orchid-calphad/orchid-data/issues/new?template=report-value-error.yml)).
