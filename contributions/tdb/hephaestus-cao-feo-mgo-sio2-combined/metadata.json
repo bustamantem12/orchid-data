@@ -127,5 +127,38 @@
     "the quaternary interior is a prediction",
     "forsterite melts 83 K low"
   ],
-  "provenance_in_release": "data/cao-feo-mgo-sio2/PROVENANCE.md of Hephaestus v0.8.1; where it differs, this file was checked against the .dat"
+  "provenance": {
+    "file": "PROVENANCE.md",
+    "note": "checked against the .dat; lists where the v0.8.1 release note differs",
+    "release_copies": [
+      {
+        "file": "PROVENANCE_v0.8.1.md",
+        "sha256": "e7443f3d447cc675771ac1215bd311fccfa495d4bc8b5eae4fba1ba4f19e7ea8",
+        "release_path": "data/cao-feo-mgo-sio2/PROVENANCE.md",
+        "url": "https://github.com/odinzen/hephaestus-mqmqa-public/blob/v0.8.1/data/cao-feo-mgo-sio2/PROVENANCE.md"
+      },
+      {
+        "file": "PROVENANCE_combined_v0.8.1.md",
+        "sha256": "296c0cade13dd350bef3e4c85f03ba257607458a0dad0230861f9ff108f35f37",
+        "release_path": "data/cao-feo-mgo-sio2/PROVENANCE_combined.md",
+        "url": "https://github.com/odinzen/hephaestus-mqmqa-public/blob/v0.8.1/data/cao-feo-mgo-sio2/PROVENANCE_combined.md"
+      }
+    ]
+  },
+  "calculation_domain": {
+    "temperature_K_fitted_data": [
+      773,
+      1893
+    ],
+    "temperature_K_recommended": [
+      800,
+      1900
+    ],
+    "composition": "Supported near the FeO-MgO-SiO2 face and along the CaMgSi2O6-MgSiO3 join with up to 30 wt% SiO2 or Mg2SiO4 added. CaO-FeO is ideal and the CaO-FeO-SiO2 face has no ternary term, which gives that face a two-liquid region no measurement supports. Do not use the file for CaO- and FeO-rich melts. The quaternary interior is a prediction. Iron saturation only, with no Fe3+.",
+    "pressure": "1 bar (0.1 MPa) standard state, as in the Robie and Hemingway, JANAF and CODATA tables the end members come from. No volume terms, so the energies do not depend on pressure. The fitted measurements were made at 1 atm.",
+    "gas": "No gas phase. Volatilization of SiO2 above approximately 2000-2200 K is not modeled.",
+    "above_last_interval": "Every end-member function in the file ends its last interval at 6000 K. That limit belongs to the file format and says nothing about validity. Above it the codes differ. Hephaestus v0.8.1 carries the last range on and logs the use. In pycalphad 0.11.2 the liquid end members fall to zero while the stoichiometric solids carry on (checked on Al2O3-SiO2.dat at 6100 K). No calculation with this database is meaningful anywhere near 6000 K.",
+    "below_298K": "The end-member data begin at 298.15 K. The .dat gives no lower limit, so the uTDB writes 0.01 K, which only marks a limit the source did not give.",
+    "superseded": "a refitted version is on the Hephaestus website and replaces this one in the next tagged release"
+  }
 }

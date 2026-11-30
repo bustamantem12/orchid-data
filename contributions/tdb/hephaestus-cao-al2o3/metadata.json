@@ -83,5 +83,31 @@
     "dry slags only: Ca12Al14O33 is left out",
     "hibonite melts 65 K high with too small a fusion heat; CaAl2O4 breaks down 41 K low"
   ],
-  "provenance_in_release": "data/cao-al2o3/PROVENANCE.md of Hephaestus v0.8.1; where it differs, this file was checked against the .dat"
+  "provenance": {
+    "file": "PROVENANCE.md",
+    "note": "checked against the .dat; lists where the v0.8.1 release note differs",
+    "release_copies": [
+      {
+        "file": "PROVENANCE_v0.8.1.md",
+        "sha256": "f55eb67057981f2ac2bc527b0eff8d1c7b44842b614a25526170570794969b16",
+        "release_path": "data/cao-al2o3/PROVENANCE.md",
+        "url": "https://github.com/odinzen/hephaestus-mqmqa-public/blob/v0.8.1/data/cao-al2o3/PROVENANCE.md"
+      }
+    ]
+  },
+  "calculation_domain": {
+    "temperature_K_fitted_data": [
+      1644,
+      2125
+    ],
+    "temperature_K_recommended": [
+      298.15,
+      2150
+    ],
+    "composition": "Data span 16.5-58 wt% CaO, x(AlO1.5) approximately 0.44-0.85. Dry slags only. Ca12Al14O33 is left out because it is stable only when the solid holds water or oxygen, so the file does not describe moist or oxidizing conditions.",
+    "pressure": "1 bar (0.1 MPa) standard state, as in the Robie and Hemingway, JANAF and CODATA tables the end members come from. No volume terms, so the energies do not depend on pressure. The fitted measurements were made at 1 atm.",
+    "gas": "No gas phase.",
+    "above_last_interval": "Every end-member function in the file ends its last interval at 6000 K. That limit belongs to the file format and says nothing about validity. Above it the codes differ. Hephaestus v0.8.1 carries the last range on and logs the use. In pycalphad 0.11.2 the liquid end members fall to zero while the stoichiometric solids carry on (checked on Al2O3-SiO2.dat at 6100 K). No calculation with this database is meaningful anywhere near 6000 K.",
+    "below_298K": "The end-member data begin at 298.15 K. The .dat gives no lower limit, so the uTDB writes 0.01 K, which only marks a limit the source did not give."
+  }
 }

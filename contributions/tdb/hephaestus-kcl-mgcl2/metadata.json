@@ -65,5 +65,31 @@
     "K2MgCl4 and K3Mg2Cl7 are not resolved",
     "the Mg-side eutectic is about 17 K off (not fitted)"
   ],
-  "provenance_in_release": "data/kcl-mgcl2/PROVENANCE.md of Hephaestus v0.8.1; where it differs, this file was checked against the .dat"
+  "provenance": {
+    "file": "PROVENANCE.md",
+    "note": "checked against the .dat; lists where the v0.8.1 release note differs",
+    "release_copies": [
+      {
+        "file": "PROVENANCE_v0.8.1.md",
+        "sha256": "a88a886447d8936481b33537c483905d02b7f578c782572ad2f554fe00f40c15",
+        "release_path": "data/kcl-mgcl2/PROVENANCE.md",
+        "url": "https://github.com/odinzen/hephaestus-mqmqa-public/blob/v0.8.1/data/kcl-mgcl2/PROVENANCE.md"
+      }
+    ]
+  },
+  "calculation_domain": {
+    "temperature_K_fitted_data": [
+      697.55,
+      761.65
+    ],
+    "temperature_K_recommended": [
+      298.15,
+      1100
+    ],
+    "composition": "Full binary. The MgCl2-side eutectic is not fitted and lies approximately 17 K from published diagrams. K2MgCl4 and K3Mg2Cl7 are not included.",
+    "pressure": "1 bar (0.1 MPa) standard state, as in the Robie and Hemingway, JANAF and CODATA tables the end members come from. No volume terms, so the energies do not depend on pressure. The fitted measurements were made at 1 atm.",
+    "gas": "No gas phase. Vaporization of the chlorides is not modeled.",
+    "above_last_interval": "Every end-member function in the file ends its last interval at 6000 K. That limit belongs to the file format and says nothing about validity. Above it the codes differ. Hephaestus v0.8.1 carries the last range on and logs the use. In pycalphad 0.11.2 the liquid end members fall to zero while the stoichiometric solids carry on (checked on Al2O3-SiO2.dat at 6100 K). No calculation with this database is meaningful anywhere near 6000 K.",
+    "below_298K": "The end-member data begin at 298.15 K. The .dat gives no lower limit, so the uTDB writes 0.01 K, which only marks a limit the source did not give."
+  }
 }
