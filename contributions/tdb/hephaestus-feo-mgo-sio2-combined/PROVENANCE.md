@@ -2,6 +2,8 @@
 
 This note describes `FeO-MgO-SiO2-combined.dat` in this folder (SHA-256 `1733d3de96d4a495841c4b5a0a284c40726a897cc6b15b693059408d1a4b409a`), checked against the file itself. The note shipped with Hephaestus v0.8.1 is kept unchanged beside it as `PROVENANCE_v0.8.1.md`. Where the two differ, this note and the file govern.
 
+The file is from Hephaestus v0.8.1 (doi:10.5281/zenodo.24353451). It is byte-identical to the file in Hephaestus v0.7.0 (doi:10.5281/zenodo.24210541).
+
 This is the v0.8.1 version. A refitted version, with a corrected FeO(l) treatment and corrected Bowen and Schairer (1932) FeO-SiO<sub>2</sub> data, is on the Hephaestus website and will replace it in the next tagged release.
 
 ## Phases and sources

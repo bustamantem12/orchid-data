@@ -2,6 +2,8 @@
 
 This note describes `LiCl-KCl.dat` in this folder (SHA-256 `f6456baa617c267d2e196932fc3583436940f874cbc7671ac80fca626501fae8`), checked against the file itself. The note shipped with Hephaestus v0.8.1 is kept unchanged beside it as `PROVENANCE_v0.8.1.md`. Where the two differ, this note and the file govern.
 
+The file is from Hephaestus v0.8.1 (doi:10.5281/zenodo.24353451). It is byte-identical to the file in Hephaestus v0.7.0 (doi:10.5281/zenodo.24210541).
+
 ## Phases and sources
 
 Phase names are given as they appear in the file.

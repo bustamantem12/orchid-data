@@ -2,6 +2,8 @@
 
 This note describes `NaCl-KCl-MgCl2.dat` in this folder (SHA-256 `498f8ba2cb15927b29f3b75d7b61df30fbeeaec78dd5957572b7e3e3f133bc5a`), checked against the file itself. The note shipped with Hephaestus v0.8.1 is kept unchanged beside it as `PROVENANCE_v0.8.1.md`. Where the two differ, this note and the file govern.
 
+The file is from Hephaestus v0.8.1 (doi:10.5281/zenodo.24353451). It is byte-identical to the file in Hephaestus v0.7.0 (doi:10.5281/zenodo.24210541).
+
 ## Phases and sources
 
 Phase names are given as they appear in the file.

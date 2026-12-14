@@ -2,6 +2,8 @@
 
 This note describes `CaO-Al2O3.dat` in this folder (SHA-256 `9925fc08fcfdea5131f42cb29e3b8751d22e80ee75c99be0a8347ab8e36fd5c0`), checked against the file itself. The note shipped with Hephaestus v0.8.1 is kept unchanged beside it as `PROVENANCE_v0.8.1.md`. Where the two differ, this note and the file govern.
 
+The file is from Hephaestus v0.8.1 (doi:10.5281/zenodo.24353451). It is byte-identical to the file in Hephaestus v0.7.0 (doi:10.5281/zenodo.24210541).
+
 ## Phases and sources
 
 Phase names are given as they appear in the file.

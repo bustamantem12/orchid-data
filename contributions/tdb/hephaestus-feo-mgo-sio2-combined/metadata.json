@@ -13,12 +13,6 @@
     }
   ],
   "assessment_doi": "10.5281/zenodo.24353451",
-  "release": {
-    "software": "Hephaestus",
-    "version": "0.8.1",
-    "doi": "10.5281/zenodo.24353451",
-    "note": "The .dat files are byte-identical in Hephaestus v0.7.0 (10.5281/zenodo.24210541) and v0.8.1."
-  },
   "assessed_by": "Odinzen LLC",
   "licence": "CC-BY-SA-4.0",
   "licence_holder": "Odinzen LLC",
@@ -27,10 +21,6 @@
     "name": "Michael E. Bustamante",
     "orcid": "0009-0009-9001-8151"
   },
-  "model_references": [
-    "10.1007/s11663-000-0103-2",
-    "10.1007/s11661-001-0226-3"
-  ],
   "phases": [
     {
       "phase": "FEO-MGO-SIO2-LIQUID",

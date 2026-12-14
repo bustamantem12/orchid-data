@@ -2,6 +2,8 @@
 
 This note describes `Al2O3-SiO2.dat` in this folder (SHA-256 `e79e0b71e52ed03284c451a60eebbb2023f8cb47766ffae7846cc7a4f160dc22`), checked against the file itself. The note shipped with Hephaestus v0.8.1 is kept unchanged beside it as `PROVENANCE_v0.8.1.md`. Where the two differ, this note and the file govern.
 
+The file is from Hephaestus v0.8.1 (doi:10.5281/zenodo.24353451). It is byte-identical to the file in Hephaestus v0.7.0 (doi:10.5281/zenodo.24210541).
+
 ## Phases and sources
 
 Phase names are given as they appear in the file.
