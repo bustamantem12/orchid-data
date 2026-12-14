@@ -587,99 +587,6 @@
    "contribution_type": "B",
    "system": "FE-GA",
    "property": "TRANSITION_TEMPERATURE",
-   "value": 903.15,
-   "unit": "K",
-   "value_printed": "about 630",
-   "unit_printed": "°C",
-   "state": {
-    "phases": [
-     {
-      "label": "A2",
-      "model_phase": "BCC_A2"
-     },
-     {
-      "label": "D03",
-      "model_phase": "FE3GA"
-     }
-    ],
-    "temperature_K": 903.15,
-    "overall_composition": {
-     "GA": 0.215,
-     "FE": 0.785
-    },
-    "reaction": {
-     "printed": "A2+D03 -> A2"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1016/s0925-8388(02)00791-0",
-    "page": "203",
-    "quote": "630"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "DSC",
-    "details": "21.5 at%Ga bulk, 2 C/min"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "FE-GA",
-   "property": "TRANSITION_TEMPERATURE",
-   "value": 938.15,
-   "unit": "K",
-   "value_printed": "about 665",
-   "unit_printed": "°C",
-   "state": {
-    "phases": [
-     {
-      "label": "A2 (ferromagnetic)",
-      "model_phase": "BCC_A2"
-     },
-     {
-      "label": "A2 (paramagnetic)",
-      "model_phase": "BCC_A2"
-     }
-    ],
-    "temperature_K": 938.15,
-    "overall_composition": {
-     "GA": 0.215,
-     "FE": 0.785
-    },
-    "reaction": {
-     "printed": "ferromagnetic -> paramagnetic transition in the A2 phase",
-     "type": "magnetic"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1016/s0925-8388(02)00791-0",
-    "page": "203",
-    "quote": "665 8C,"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "DSC",
-    "details": "21.5 at%Ga bulk, 2 C/min"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "FE-GA",
-   "property": "TRANSITION_TEMPERATURE",
    "value": 995.55,
    "unit": "K",
    "value_printed": "722.4",
@@ -3300,96 +3207,6 @@
    "contribution_type": "B",
    "system": "GA-MN",
    "property": "TRANSITION_TEMPERATURE",
-   "value": 1093.15,
-   "unit": "K",
-   "value_printed": "about 820",
-   "unit_printed": "°C",
-   "state": {
-    "phases": [
-     {
-      "label": "βMn"
-     },
-     {
-      "label": "γMn"
-     }
-    ],
-    "temperature_K": 1093.15,
-    "overall_composition": {
-     "MN": 0.896,
-     "GA": 0.104
-    },
-    "reaction": {
-     "printed": "βMn → γMn",
-     "type": "polymorphic"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1016/j.jallcom.2012.04.065",
-    "page": "334",
-    "quote": "820"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "DSC heating at 10 K/min",
-    "details": "DSC heating curve of the 89.6 at.% Mn alloy, Fig. 3(a)"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "GA-MN",
-   "property": "TRANSITION_TEMPERATURE",
-   "value": 1383.15,
-   "unit": "K",
-   "value_printed": "about 1110",
-   "unit_printed": "°C",
-   "state": {
-    "phases": [
-     {
-      "label": "γMn"
-     },
-     {
-      "label": "δMn"
-     }
-    ],
-    "temperature_K": 1383.15,
-    "overall_composition": {
-     "MN": 0.896,
-     "GA": 0.104
-    },
-    "reaction": {
-     "printed": "γMn → δMn",
-     "type": "polymorphic"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1016/j.jallcom.2012.04.065",
-    "page": "334",
-    "quote": "1110"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "DSC heating at 10 K/min",
-    "details": "DSC heating curve of the 89.6 at.% Mn alloy, Fig. 3(a)"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "GA-MN",
-   "property": "TRANSITION_TEMPERATURE",
    "value": 1323.15,
    "unit": "K",
    "value_printed": "about 1050",
@@ -3878,54 +3695,6 @@
    "method": {
     "kind": "DSC heating at 10 K/min",
     "details": "alloy 86.5 at.% Mn; βMn + γMn → γMn"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "GA-MN",
-   "property": "TRANSITION_TEMPERATURE",
-   "value": 935.15,
-   "unit": "K",
-   "value_printed": "662",
-   "unit_printed": "°C",
-   "state": {
-    "phases": [
-     {
-      "label": "η"
-     },
-     {
-      "label": "βMn"
-     },
-     {
-      "label": "γMn"
-     }
-    ],
-    "temperature_K": 935.15,
-    "overall_composition": {
-     "MN": 0.794,
-     "GA": 0.206
-    },
-    "reaction": {
-     "printed": "η → βMn + γMn"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1016/j.jallcom.2012.04.065",
-    "page": "335",
-    "quote": "662",
-    "table": "2"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "DSC heating at 10 K/min",
-    "details": "alloy 79.4 at.% Mn; η → βMn + γMn"
    }
   },
   {
@@ -4748,54 +4517,6 @@
    "contribution_type": "B",
    "system": "GA-MN",
    "property": "TRANSITION_TEMPERATURE",
-   "value": 1003.15,
-   "unit": "K",
-   "value_printed": "730",
-   "unit_printed": "°C",
-   "state": {
-    "phases": [
-     {
-      "label": "η"
-     },
-     {
-      "label": "ε"
-     },
-     {
-      "label": "γMn"
-     }
-    ],
-    "temperature_K": 1003.15,
-    "overall_composition": {
-     "MN": 0.724,
-     "GA": 0.276
-    },
-    "reaction": {
-     "printed": "η → ε + γMn"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1016/j.jallcom.2012.04.065",
-    "page": "335",
-    "quote": "730",
-    "table": "2"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "DSC heating at 10 K/min",
-    "details": "alloy 72.4 at.% Mn; η → ε + γMn"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "GA-MN",
-   "property": "TRANSITION_TEMPERATURE",
    "value": 1283.15,
    "unit": "K",
    "value_printed": "1010",
@@ -4886,6 +4607,54 @@
    "contribution_type": "B",
    "system": "GA-MN",
    "property": "TRANSITION_TEMPERATURE",
+   "value": 1003.15,
+   "unit": "K",
+   "value_printed": "730",
+   "unit_printed": "°C",
+   "state": {
+    "phases": [
+     {
+      "label": "η"
+     },
+     {
+      "label": "ε"
+     },
+     {
+      "label": "γMn"
+     }
+    ],
+    "temperature_K": 1003.15,
+    "overall_composition": {
+     "MN": 0.717,
+     "GA": 0.283
+    },
+    "reaction": {
+     "printed": "η → ε + γMn"
+    }
+   },
+   "evidence_class": "experimental",
+   "provenance": {
+    "doi": "10.1016/j.jallcom.2012.04.065",
+    "page": "335",
+    "quote": "730",
+    "table": "2"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "github": "bustamantem12",
+    "affiliation": "Texas A&M University"
+   },
+   "licence_consent": "CC-BY-4.0",
+   "method": {
+    "kind": "DSC heating at 10 K/min",
+    "details": "alloy 71.7 at.% Mn; η → ε + γMn"
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "GA-MN",
+   "property": "TRANSITION_TEMPERATURE",
    "value": 1263.15,
    "unit": "K",
    "value_printed": "990",
@@ -4970,54 +4739,6 @@
    "method": {
     "kind": "DSC heating at 10 K/min",
     "details": "alloy 71.7 at.% Mn; δMn + L → L"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "GA-MN",
-   "property": "TRANSITION_TEMPERATURE",
-   "value": 984.15,
-   "unit": "K",
-   "value_printed": "711",
-   "unit_printed": "°C",
-   "state": {
-    "phases": [
-     {
-      "label": "η"
-     },
-     {
-      "label": "γ1"
-     },
-     {
-      "label": "ε"
-     }
-    ],
-    "temperature_K": 984.15,
-    "overall_composition": {
-     "MN": 0.694,
-     "GA": 0.306
-    },
-    "reaction": {
-     "printed": "η → γ1 + ε"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1016/j.jallcom.2012.04.065",
-    "page": "335",
-    "quote": "711",
-    "table": "2"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "DSC heating at 10 K/min",
-    "details": "alloy 69.4 at.% Mn; η → γ1 + ε"
    }
   },
   {
@@ -5291,54 +5012,6 @@
    "method": {
     "kind": "DSC heating at 10 K/min",
     "details": "alloy 68.7 at.% Mn; ε + L → L"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "GA-MN",
-   "property": "TRANSITION_TEMPERATURE",
-   "value": 1033.15,
-   "unit": "K",
-   "value_printed": "760",
-   "unit_printed": "°C",
-   "state": {
-    "phases": [
-     {
-      "label": "γ1"
-     },
-     {
-      "label": "ε"
-     },
-     {
-      "label": "σ2"
-     }
-    ],
-    "temperature_K": 1033.15,
-    "overall_composition": {
-     "MN": 0.676,
-     "GA": 0.324
-    },
-    "reaction": {
-     "printed": "γ1 → ε + σ2"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1016/j.jallcom.2012.04.065",
-    "page": "335",
-    "quote": "760",
-    "table": "2"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "DSC heating at 10 K/min",
-    "details": "alloy 67.6 at.% Mn; γ1 → ε + σ2"
    }
   },
   {
@@ -5708,54 +5381,6 @@
    "contribution_type": "B",
    "system": "GA-MN",
    "property": "TRANSITION_TEMPERATURE",
-   "value": 1183.15,
-   "unit": "K",
-   "value_printed": "910",
-   "unit_printed": "°C",
-   "state": {
-    "phases": [
-     {
-      "label": "σ3"
-     },
-     {
-      "label": "ε"
-     },
-     {
-      "label": "L"
-     }
-    ],
-    "temperature_K": 1183.15,
-    "overall_composition": {
-     "MN": 0.619,
-     "GA": 0.381
-    },
-    "reaction": {
-     "printed": "σ3 → ε + L"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1016/j.jallcom.2012.04.065",
-    "page": "335",
-    "quote": "910",
-    "table": "2"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "DSC heating at 10 K/min",
-    "details": "alloy 61.9 at.% Mn; σ3 → ε + L"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "GA-MN",
-   "property": "TRANSITION_TEMPERATURE",
    "value": 1220.15,
    "unit": "K",
    "value_printed": "947",
@@ -5930,6 +5555,54 @@
    "method": {
     "kind": "DSC heating at 10 K/min",
     "details": "alloy 59.8 at.% Mn; σ3 → σ3 + L"
+   }
+  },
+  {
+   "contribution_type": "B",
+   "system": "GA-MN",
+   "property": "TRANSITION_TEMPERATURE",
+   "value": 1183.15,
+   "unit": "K",
+   "value_printed": "910",
+   "unit_printed": "°C",
+   "state": {
+    "phases": [
+     {
+      "label": "σ3"
+     },
+     {
+      "label": "ε"
+     },
+     {
+      "label": "L"
+     }
+    ],
+    "temperature_K": 1183.15,
+    "overall_composition": {
+     "MN": 0.598,
+     "GA": 0.402
+    },
+    "reaction": {
+     "printed": "σ3 → ε + L"
+    }
+   },
+   "evidence_class": "experimental",
+   "provenance": {
+    "doi": "10.1016/j.jallcom.2012.04.065",
+    "page": "335",
+    "quote": "910",
+    "table": "2"
+   },
+   "contributor": {
+    "name": "Michael E. Bustamante",
+    "orcid": "0009-0009-9001-8151",
+    "github": "bustamantem12",
+    "affiliation": "Texas A&M University"
+   },
+   "licence_consent": "CC-BY-4.0",
+   "method": {
+    "kind": "DSC heating at 10 K/min",
+    "details": "alloy 59.8 at.% Mn; σ3 → ε + L"
    }
   },
   {
@@ -6437,100 +6110,6 @@
    "method": {
     "kind": "DSC heating at 10 K/min",
     "details": "alloy 50.9 at.% Mn; τ → τ + L"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "GA-MN",
-   "property": "TRANSITION_TEMPERATURE",
-   "value": 1054.15,
-   "unit": "K",
-   "value_printed": "781",
-   "unit_printed": "°C",
-   "state": {
-    "phases": [
-     {
-      "label": "τ"
-     },
-     {
-      "label": "σ3"
-     },
-     {
-      "label": "L"
-     }
-    ],
-    "temperature_K": 1054.15,
-    "overall_composition": {
-     "MN": 0.509,
-     "GA": 0.491
-    },
-    "reaction": {
-     "printed": "τ → σ3 + L"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1016/j.jallcom.2012.04.065",
-    "page": "335",
-    "quote": "781",
-    "table": "2"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "DSC heating at 10 K/min",
-    "details": "alloy 50.9 at.% Mn; τ → σ3 + L"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "GA-MN",
-   "property": "INVARIANT_TEMPERATURE",
-   "value": 1313.15,
-   "unit": "K",
-   "value_printed": "about 1040",
-   "unit_printed": "°C",
-   "state": {
-    "phases": [
-     {
-      "label": "L"
-     },
-     {
-      "label": "δMn"
-     },
-     {
-      "label": "γMn"
-     },
-     {
-      "label": "ε"
-     }
-    ],
-    "temperature_K": 1313.15,
-    "reaction": {
-     "printed": "L, δMn, γMn and ε phases exist at about 1040 °C"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1016/j.jallcom.2012.04.065",
-    "page": "336",
-    "quote": "about 1040"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "DSC",
-    "details": "composition range 70 to 80 at.% Mn"
    }
   },
   {
@@ -7779,6 +7358,10 @@
      }
     ],
     "temperature_K": 925.0,
+    "overall_composition": {
+     "FE": 0.75,
+     "GA": 0.25
+    },
     "reaction": {
      "printed": "beta -> alpha",
      "type": "other"
@@ -7799,47 +7382,7 @@
    "licence_consent": "CC-BY-4.0",
    "method": {
     "kind": "high temperature X-ray diffraction",
-    "details": "high temperature X-ray analysis, reflections (111) and (222); arrow (1) in Fig. 1(c)"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "FE-GA",
-   "property": "TRANSITION_TEMPERATURE",
-   "value": 900.0,
-   "unit": "K",
-   "value_printed": "about 900",
-   "unit_printed": "K",
-   "state": {
-    "phases": [
-     {
-      "label": "β"
-     },
-     {
-      "label": "α"
-     }
-    ],
-    "temperature_K": 900.0,
-    "reaction": {
-     "printed": "β→α"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1143/jpsj.33.1318",
-    "page": "1320",
-    "quote": "about 900"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "thermomagnetic curve",
-    "details": "Fig. 4(a)"
+    "details": "high temperature X-ray analysis, reflections (111) and (222); arrow (1) in Fig. 1(c); formula composition, the β Fe3Ga of Fig. 1(c) (p. 1319)"
    }
   },
   {
@@ -7972,133 +7515,6 @@
    "method": {
     "kind": "thermomagnetic curve",
     "details": "27 and 30% Ga, 10 °C/min"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "FE-GA",
-   "property": "TRANSITION_TEMPERATURE",
-   "value": 900.0,
-   "unit": "K",
-   "value_printed": "about 900",
-   "unit_printed": "K",
-   "state": {
-    "phases": [
-     {
-      "label": "α''"
-     },
-     {
-      "label": "α"
-     }
-    ],
-    "temperature_K": 900.0,
-    "reaction": {
-     "printed": "order-disorder transformation (α''→α)",
-     "type": "order-disorder"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1143/jpsj.33.1318",
-    "page": "1321",
-    "quote": "about 900"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "thermomagnetic curve",
-    "details": "27 and 30% Ga, rapid cooling from 1050 K where bcc is stable"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "FE-MN",
-   "property": "TRANSITION_TEMPERATURE",
-   "value": 435.15,
-   "unit": "K",
-   "value_printed": "162",
-   "unit_printed": "°C",
-   "state": {
-    "phases": [
-     {
-      "label": "γ Fe-Mn (antiferromagnetic)"
-     },
-     {
-      "label": "γ Fe-Mn (paramagnetic)"
-     }
-    ],
-    "temperature_K": 435.15,
-    "reaction": {
-     "printed": "Neel temperature",
-     "type": "magnetic"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1143/jpsj.21.1281",
-    "page": "1283",
-    "quote": "162"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "susceptibility",
-    "details": "single crystal samples of the anisotropy measurements"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "FE-MN",
-   "property": "TRANSITION_TEMPERATURE",
-   "value": 420.15,
-   "unit": "K",
-   "value_printed": "147",
-   "unit_printed": "°C",
-   "state": {
-    "phases": [
-     {
-      "label": "γ Fe-Mn (antiferromagnetic)"
-     },
-     {
-      "label": "γ Fe-Mn (paramagnetic)"
-     }
-    ],
-    "temperature_K": 420.15,
-    "overall_composition": {
-     "MN": 0.281,
-     "FE": 0.719
-    },
-    "reaction": {
-     "printed": "Neel temperature",
-     "type": "magnetic"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1143/jpsj.21.1281",
-    "page": "1285",
-    "quote": "147"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "magnetic balance",
-    "details": "sample No. 6, 28.1 at.% Mn-Fe, Fig. 4(a), no thermal hysteresis"
    }
   },
   {
@@ -8349,6 +7765,10 @@
      }
     ],
     "temperature_K": 435.0,
+    "overall_composition": {
+     "MN": 0.309,
+     "FE": 0.691
+    },
     "reaction": {
      "printed": "Neel temperature",
      "type": "magnetic"
@@ -8370,7 +7790,7 @@
    "licence_consent": "CC-BY-4.0",
    "method": {
     "kind": "chi-T curve break",
-    "details": "Table I, sample 8a (single crystal)"
+    "details": "Table I, sample 8a (single crystal); Table I (p. 1286) prints 30.9 at.% Mn once for the single crystals 8a to 8d, centred on their rows"
    }
   },
   {
@@ -8667,6 +8087,10 @@
      }
     ],
     "temperature_K": 1020.0,
+    "overall_composition": {
+     "MN": 0.716,
+     "GA": 0.284
+    },
     "reaction": {
      "printed": "ε to γ-Mn phase"
     }
@@ -8686,7 +8110,7 @@
    "licence_consent": "CC-BY-4.0",
    "method": {
     "kind": "magnetic susceptibility measurement",
-    "details": "inverse susceptibility vs temperature, typical specimen"
+    "details": "inverse susceptibility vs temperature, typical specimen; the typical specimen of Figs. 1 and 2 (p. 143), compositions by chemical analysis"
    }
   },
   {
@@ -8707,6 +8131,10 @@
      }
     ],
     "temperature_K": 210.0,
+    "overall_composition": {
+     "MN": 0.62,
+     "GA": 0.38
+    },
     "reaction": {
      "printed": "Curie temperature",
      "type": "magnetic"
@@ -8727,7 +8155,7 @@
    "licence_consent": "CC-BY-4.0",
    "method": {
     "kind": "magnetization measurement",
-    "details": "62 at % Mn"
+    "details": "62 at % Mn; composition by chemical analysis (p. 1096)"
    }
   },
   {
@@ -9012,47 +8440,6 @@
   },
   {
    "contribution_type": "B",
-   "system": "CR-FE-MN",
-   "property": "TRANSITION_TEMPERATURE",
-   "value": 381.0,
-   "unit": "K",
-   "value_printed": "~381",
-   "unit_printed": "K",
-   "state": {
-    "phases": [
-     {
-      "label": "Fe-Mn-Cr (alloy U) (fcc, paramagnetic)"
-     },
-     {
-      "label": "Fe-Mn-Cr (alloy U) (fcc, antiferromagnetic)"
-     }
-    ],
-    "temperature_K": 381.0,
-    "reaction": {
-     "printed": "para- to antiferromagnetic transition",
-     "type": "magnetic"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1016/j.matdes.2016.12.003",
-    "page": "129",
-    "quote": "~381"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "electrical resistivity",
-    "details": "alloy U, curve (c) normal treatment, coincides with hot rolled curve (d)"
-   }
-  },
-  {
-   "contribution_type": "B",
    "system": "FE-GA-MN",
    "property": "TRANSITION_TEMPERATURE",
    "value": 800.0,
@@ -9271,52 +8658,6 @@
    "method": {
     "kind": "magnetization measurement",
     "details": "H = 500 Oe, cooling from T = 350 K"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "FE-GA-MN",
-   "property": "TRANSITION_TEMPERATURE",
-   "value": 150.0,
-   "unit": "K",
-   "value_printed": "≈150",
-   "unit_printed": "K",
-   "state": {
-    "phases": [
-     {
-      "label": "Fe45.2Mn25.9Ga28.9 (L21, ferromagnetic)"
-     },
-     {
-      "label": "Fe45.2Mn25.9Ga28.9 (L21, paramagnetic)"
-     }
-    ],
-    "temperature_K": 150.0,
-    "overall_composition": {
-     "FE": 0.452,
-     "MN": 0.259,
-     "GA": 0.289
-    },
-    "reaction": {
-     "printed": "FM to PM transition",
-     "type": "magnetic"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1016/j.intermet.2019.03.008",
-    "page": "7",
-    "quote": "≈150 K can be deﬁnitely ascribe"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "magnetization measurement",
-    "details": "H = 500 Oe"
    }
   },
   {
@@ -9819,51 +9160,6 @@
    "contribution_type": "B",
    "system": "GA-MN",
    "property": "TRANSITION_TEMPERATURE",
-   "value": 147.0,
-   "unit": "K",
-   "value_printed": "147",
-   "unit_printed": "K",
-   "state": {
-    "phases": [
-     {
-      "label": "Mn8Ga5 (sample #1, paramagnetic)"
-     },
-     {
-      "label": "Mn8Ga5 (sample #1, magnetic order)"
-     }
-    ],
-    "temperature_K": 147.0,
-    "overall_composition": {
-     "MN": 0.6153846154,
-     "GA": 0.3846153846
-    },
-    "reaction": {
-     "printed": "magnetic order is established on cooling",
-     "type": "magnetic"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1016/j.actamat.2016.04.053",
-    "page": "152",
-    "quote": "below at 147 K"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "SQUID magnetometry",
-    "details": "magnetization measurement (Fig. 9); nominal composition with 3 wt.% Mn excess added (p. 148); the sample has more than one phase"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "GA-MN",
-   "property": "TRANSITION_TEMPERATURE",
    "value": 146.0,
    "unit": "K",
    "value_printed": "146",
@@ -9878,6 +9174,10 @@
      }
     ],
     "temperature_K": 146.0,
+    "overall_composition": {
+     "MN": 0.6153846154,
+     "GA": 0.3846153846
+    },
     "reaction": {
      "printed": "Tc",
      "type": "magnetic"
@@ -9898,48 +9198,7 @@
    "licence_consent": "CC-BY-4.0",
    "method": {
     "kind": "SQUID magnetometry",
-    "details": "H_app = 0.1 T, ZFC and FC"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "GA-MN",
-   "property": "TRANSITION_TEMPERATURE",
-   "value": 419.15,
-   "unit": "K",
-   "value_printed": "146",
-   "unit_printed": "°C",
-   "state": {
-    "phases": [
-     {
-      "label": "Mn8Ga5 (sample #1, paramagnetic)"
-     },
-     {
-      "label": "Mn8Ga5 (sample #1, magnetic order)"
-     }
-    ],
-    "temperature_K": 419.15,
-    "reaction": {
-     "printed": "Tc",
-     "type": "magnetic"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1016/j.actamat.2016.04.053",
-    "page": "152",
-    "quote": "146"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "SQUID magnetometry",
-    "details": "inset derivative of magnetization"
+    "details": "H_app = 0.1 T, ZFC and FC; nominal composition with 3 wt.% Mn excess added (p. 148); the sample has more than one phase"
    }
   },
   {
@@ -10290,84 +9549,6 @@
    "method": {
     "kind": "thermal analysis",
     "details": "freezing-point of the iron used"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "FE",
-   "property": "TRANSITION_TEMPERATURE",
-   "value": 1662.15,
-   "unit": "K",
-   "value_printed": "1389",
-   "unit_printed": "°C",
-   "state": {
-    "phases": [
-     {
-      "label": "δ-Fe"
-     },
-     {
-      "label": "γ-Fe"
-     }
-    ],
-    "temperature_K": 1662.15,
-    "reaction": {
-     "printed": "A4 (δ/γ) transition",
-     "type": "polymorphic"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1098/rsta.1957.0004",
-    "page": "418",
-    "quote": "13890 C"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "thermal analysis",
-    "details": "A4 transition of the iron used"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "MN",
-   "property": "TRANSITION_TEMPERATURE",
-   "value": 1517.15,
-   "unit": "K",
-   "value_printed": "1244",
-   "unit_printed": "°C",
-   "state": {
-    "phases": [
-     {
-      "label": "Mn"
-     }
-    ],
-    "temperature_K": 1517.15,
-    "reaction": {
-     "printed": "freezing-point"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1098/rsta.1957.0004",
-    "page": "424",
-    "quote": "(1244Q C)"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "thermal analysis",
-    "details": "smoothed curves drawn through observed liquidus points"
    }
   },
   {
@@ -11171,51 +10352,6 @@
    "method": {
     "kind": "thermal analysis",
     "details": "reaction delta-Mn (12.5 at. % Cu) = liquid (24 at. % Cu) + gamma-Mn (11.8 at. % Cu)"
-   }
-  },
-  {
-   "contribution_type": "B",
-   "system": "MN-TI",
-   "property": "INVARIANT_TEMPERATURE",
-   "value": 1394.15,
-   "unit": "K",
-   "value_printed": "1121",
-   "unit_printed": "°C",
-   "state": {
-    "phases": [
-     {
-      "label": "δ"
-     },
-     {
-      "label": "γ"
-     },
-     {
-      "label": "β"
-     }
-    ],
-    "temperature_K": 1394.15,
-    "reaction": {
-     "printed": "eutectoid",
-     "type": "eutectoid"
-    }
-   },
-   "evidence_class": "experimental",
-   "provenance": {
-    "doi": "10.1098/rsta.1957.0004",
-    "page": "452",
-    "quote": "Mn-Ti eutectoid 1121 0 48 0'17",
-    "table": "4"
-   },
-   "contributor": {
-    "name": "Michael E. Bustamante",
-    "orcid": "0009-0009-9001-8151",
-    "github": "bustamantem12",
-    "affiliation": "Texas A&M University"
-   },
-   "licence_consent": "CC-BY-4.0",
-   "method": {
-    "kind": "thermal analysis",
-    "details": "Mn-Ti eutectoid"
    }
   },
   {
@@ -19163,6 +18299,9 @@
       "model_phase": "LIQUID"
      },
      {
+      "label": "Mn2Ti"
+     },
+     {
       "label": "Mn3Ti",
       "model_phase": "MN3TI"
      }
@@ -19193,7 +18332,7 @@
    "licence_consent": "CC-BY-4.0",
    "method": {
     "kind": "thermal analysis",
-    "details": "cooling curve"
+    "details": "cooling curve; peritectic liquid + Mn2Ti = Mn3Ti: Mn3Ti 'is formed by a peritectic reaction between 1230 and 1250 °C' with Mn2Ti on the liquidus above (p. 434, Fig. 14 p. 435)"
    }
   },
   {
@@ -19257,6 +18396,9 @@
       "model_phase": "LIQUID"
      },
      {
+      "label": "Mn2Ti"
+     },
+     {
       "label": "Mn3Ti",
       "model_phase": "MN3TI"
      }
@@ -19287,7 +18429,7 @@
    "licence_consent": "CC-BY-4.0",
    "method": {
     "kind": "thermal analysis",
-    "details": "cooling curve"
+    "details": "cooling curve; peritectic liquid + Mn2Ti = Mn3Ti: Mn3Ti 'is formed by a peritectic reaction between 1230 and 1250 °C' with Mn2Ti on the liquidus above (p. 434, Fig. 14 p. 435)"
    }
   },
   {
@@ -19351,6 +18493,9 @@
       "model_phase": "LIQUID"
      },
      {
+      "label": "Mn2Ti"
+     },
+     {
       "label": "Mn3Ti",
       "model_phase": "MN3TI"
      }
@@ -19381,7 +18526,7 @@
    "licence_consent": "CC-BY-4.0",
    "method": {
     "kind": "thermal analysis",
-    "details": "cooling curve"
+    "details": "cooling curve; peritectic liquid + Mn2Ti = Mn3Ti: Mn3Ti 'is formed by a peritectic reaction between 1230 and 1250 °C' with Mn2Ti on the liquidus above (p. 434, Fig. 14 p. 435)"
    }
   },
   {
@@ -19397,6 +18542,9 @@
      {
       "label": "liquid",
       "model_phase": "LIQUID"
+     },
+     {
+      "label": "Mn2Ti"
      },
      {
       "label": "Mn3Ti",
@@ -19429,7 +18577,7 @@
    "licence_consent": "CC-BY-4.0",
    "method": {
     "kind": "thermal analysis",
-    "details": "cooling curve"
+    "details": "cooling curve; peritectic liquid + Mn2Ti = Mn3Ti: Mn3Ti 'is formed by a peritectic reaction between 1230 and 1250 °C' with Mn2Ti on the liquidus above (p. 434, Fig. 14 p. 435)"
    }
   },
   {
@@ -19445,6 +18593,9 @@
      {
       "label": "liquid",
       "model_phase": "LIQUID"
+     },
+     {
+      "label": "Mn2Ti"
      },
      {
       "label": "Mn3Ti",
@@ -19477,7 +18628,7 @@
    "licence_consent": "CC-BY-4.0",
    "method": {
     "kind": "thermal analysis",
-    "details": "heating curve"
+    "details": "heating curve; peritectic liquid + Mn2Ti = Mn3Ti: Mn3Ti 'is formed by a peritectic reaction between 1230 and 1250 °C' with Mn2Ti on the liquidus above (p. 434, Fig. 14 p. 435)"
    }
   },
   {
@@ -19592,6 +18743,9 @@
       "model_phase": "LIQUID"
      },
      {
+      "label": "Mn2Ti"
+     },
+     {
       "label": "Mn3Ti",
       "model_phase": "MN3TI"
      }
@@ -19622,7 +18776,7 @@
    "licence_consent": "CC-BY-4.0",
    "method": {
     "kind": "thermal analysis",
-    "details": "heating curve"
+    "details": "heating curve; peritectic liquid + Mn2Ti = Mn3Ti: Mn3Ti 'is formed by a peritectic reaction between 1230 and 1250 °C' with Mn2Ti on the liquidus above (p. 434, Fig. 14 p. 435)"
    }
   },
   {
@@ -19638,6 +18792,9 @@
      {
       "label": "liquid",
       "model_phase": "LIQUID"
+     },
+     {
+      "label": "Mn2Ti"
      },
      {
       "label": "Mn3Ti",
@@ -19670,7 +18827,7 @@
    "licence_consent": "CC-BY-4.0",
    "method": {
     "kind": "thermal analysis",
-    "details": "heating curve"
+    "details": "heating curve; peritectic liquid + Mn2Ti = Mn3Ti: Mn3Ti 'is formed by a peritectic reaction between 1230 and 1250 °C' with Mn2Ti on the liquidus above (p. 434, Fig. 14 p. 435)"
    }
   },
   {
@@ -19785,6 +18942,9 @@
       "model_phase": "LIQUID"
      },
      {
+      "label": "Mn2Ti"
+     },
+     {
       "label": "Mn3Ti",
       "model_phase": "MN3TI"
      }
@@ -19815,7 +18975,7 @@
    "licence_consent": "CC-BY-4.0",
    "method": {
     "kind": "thermal analysis",
-    "details": "cooling curve"
+    "details": "cooling curve; peritectic liquid + Mn2Ti = Mn3Ti: Mn3Ti 'is formed by a peritectic reaction between 1230 and 1250 °C' with Mn2Ti on the liquidus above (p. 434, Fig. 14 p. 435)"
    }
   },
   {
@@ -19879,6 +19039,9 @@
       "model_phase": "LIQUID"
      },
      {
+      "label": "Mn2Ti"
+     },
+     {
       "label": "Mn3Ti",
       "model_phase": "MN3TI"
      }
@@ -19909,7 +19072,7 @@
    "licence_consent": "CC-BY-4.0",
    "method": {
     "kind": "thermal analysis",
-    "details": "cooling curve"
+    "details": "cooling curve; peritectic liquid + Mn2Ti = Mn3Ti: Mn3Ti 'is formed by a peritectic reaction between 1230 and 1250 °C' with Mn2Ti on the liquidus above (p. 434, Fig. 14 p. 435)"
    }
   },
   {
@@ -19925,6 +19088,9 @@
      {
       "label": "liquid",
       "model_phase": "LIQUID"
+     },
+     {
+      "label": "Mn2Ti"
      },
      {
       "label": "Mn3Ti",
@@ -19957,7 +19123,7 @@
    "licence_consent": "CC-BY-4.0",
    "method": {
     "kind": "thermal analysis",
-    "details": "heating curve"
+    "details": "heating curve; peritectic liquid + Mn2Ti = Mn3Ti: Mn3Ti 'is formed by a peritectic reaction between 1230 and 1250 °C' with Mn2Ti on the liquidus above (p. 434, Fig. 14 p. 435)"
    }
   },
   {
@@ -19973,6 +19139,9 @@
      {
       "label": "liquid",
       "model_phase": "LIQUID"
+     },
+     {
+      "label": "Mn2Ti"
      },
      {
       "label": "Mn3Ti",
@@ -20005,7 +19174,7 @@
    "licence_consent": "CC-BY-4.0",
    "method": {
     "kind": "thermal analysis",
-    "details": "cooling curve"
+    "details": "cooling curve; peritectic liquid + Mn2Ti = Mn3Ti: Mn3Ti 'is formed by a peritectic reaction between 1230 and 1250 °C' with Mn2Ti on the liquidus above (p. 434, Fig. 14 p. 435)"
    }
   },
   {
